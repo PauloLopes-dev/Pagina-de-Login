@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 320px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.container h2 {
+    font-size: 32px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.campo {
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+#username {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+
+#pass {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+
+.botao {
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: royalblue;
+    border-radius: 8px;
+}
